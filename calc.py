@@ -1,9 +1,9 @@
 while True:
-    op = input("Операция (+, -, *, /) или 'q' для выхода: ")
+    op = input("Операция (+, -, *, /, **) или 'q' для выхода: ")
     if op == 'q': break
     
-    if op not in ('+', '-', '*', '/'):
-        print("Ошибка: неизвестная операция")
+    if op not in ('+', '-', '*', '/', '**'):
+        print("Ошибка: неизвестная операция. Допустимы +, -, *, /, **")
         continue
     
     try:
@@ -13,6 +13,7 @@ while True:
         elif op == '-': print(a - b)
         elif op == '*': print(a * b)
         elif op == '/': print(a / b)
+        elif op == '**': print(a ** b)
     except ZeroDivisionError:
         print("Ошибка: деление на ноль")
     except ValueError:
