@@ -13,7 +13,6 @@ while True:
         elif op == '-': print(a - b)
         elif op == '*': print(a * b)
         elif op == '/': print(a / b)
-        elif op == '**': print(a ** b)
     except ZeroDivisionError:
         print("Ошибка: деление на ноль")
     except ValueError:
