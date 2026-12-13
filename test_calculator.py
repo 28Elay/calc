@@ -1,6 +1,6 @@
 import unittest
 
-from calc import add, divide, power
+from calc import add, divide, multiply, power
 
 
 class CalculatorTests(unittest.TestCase):
@@ -12,6 +12,13 @@ class CalculatorTests(unittest.TestCase):
 
     def test_divide(self):
         self.assertEqual(divide(10, 2), 5)
+    
+    def test_multiply(self):
+        self.assertEqual(multiply(2, 3), 6)
+
+    def test_divide_by_zero(self):
+        with self.assertRaises(ZeroDivisionError):
+            divide(5, 0)
         
 
 
