@@ -9,10 +9,14 @@ while True:
     try:
         a = float(input("Число 1: "))
         b = float(input("Число 2: "))
-        if op == '+': print(a + b)
-        elif op == '-': print(a - b)
-        elif op == '*': print(a * b)
-        elif op == '/': print(a / b)
+        result = None
+        if op == '+': result = a + b
+        elif op == '-': result = a - b
+        elif op == '*': result = a * b
+        elif op == '/': result = a / b
+        elif op == '**': result = a ** b
+        if result is not None:
+            print(f"Результат: {result:.2f}")
     except ZeroDivisionError:
         print("Ошибка: деление на ноль")
     except ValueError:
