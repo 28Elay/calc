@@ -24,6 +24,13 @@ class DivisionContractTests(unittest.TestCase):
         with self.assertRaises(ZeroDivisionError):
             divide(0, 0)
 
+    def test_divide_by_negative_zero(self):
+        with self.assertRaises(ZeroDivisionError):
+            divide(5, -0.0)
+
+    def test_divide_large_numbers(self):
+        self.assertEqual(divide(10**20, 10**10), 10**10)
+
 
 if __name__ == "__main__":
     unittest.main()
